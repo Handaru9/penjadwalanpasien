@@ -1,0 +1,205 @@
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Dental theme */
+:root {
+  --dent-primary: #0f766e; /* teal-ish */
+  --dent-accent: #7dd3fc; /* light blue */
+  --dent-bg: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  --dent-white: #ffffff;
+  --dent-muted: #6b7280;
+  --dent-danger: #ef4444;
+}
+
+.dent-theme {
+  background: var(--dent-bg);
+  color: #044f4a;
+}
+
+.dent-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  color: var(--dent-primary);
+}
+
+.tooth-icon {
+  width: 28px;
+  height: 28px;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: var(--dent-primary) !important;
+  color: var(--dent-white) !important;
+}
+
+.btn-danger {
+  background: var(--dent-danger) !important;
+  color: var(--dent-white) !important;
+}
+
+.thead-dent {
+  background: rgba(15,118,110,0.06);
+}
+
+.date-bubble {
+  background: rgba(125,211,252,0.3);
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+}
+
+.appointment-chip {
+  font-size: 0.75rem;
+  margin-top: .25rem;
+  padding-left: .25rem;
+  border-left: 4px solid rgba(15,118,110,0.6);
+}
+
+.detail-panel .entry {
+  border-left: 4px solid rgba(15,118,110,0.6);
+  padding: .5rem;
+  margin-bottom: .5rem;
+  border-radius: .25rem;
+}
+
+/* Layout utilities used by App.tsx */
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  background: var(--dent-white);
+  padding: 1.25rem;
+  border-radius: 12px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.input, select {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.button {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+.table th, .table td {
+  padding: 0.5rem;
+  border-bottom: 1px solid #eef2f7;
+  text-align: left;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+.calendar-cell {
+  border: 1px solid #e6f7f7;
+  padding: 0.5rem;
+  min-height: 90px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.flex-center {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap: .5rem;
+}
+
+/* Modal / overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.modal {
+  background: var(--dent-white);
+  width: 100%;
+  max-width: 980px;
+  height: 70%;
+  border-radius: 12px 12px 0 0;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom: .75rem;
+}
+
+.muted {
+  color: var(--dent-muted);
+}
+
+.rounded-sm {
+  border-radius: 8px;
+}
